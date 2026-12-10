@@ -103,9 +103,4 @@ tests/               43 tests, including a fake Gemini server so no API key is n
 - **Demo protection:** a daily request cap and a file-size limit protect the free API quota
 - **Prompt and schema live in code** (`extractor.py`, `schema.py`) and are versioned into the cache key
 
-## Roadmap
 
-- [ ] Evaluate on a harder set of real, anonymised invoices
-- [ ] Local backend with Ollama, and a cloud-vs-local accuracy comparison
-- [ ] Multi-page PDF handling and tax-inclusive invoices
-- [ ] Docker image and a hosted demo
