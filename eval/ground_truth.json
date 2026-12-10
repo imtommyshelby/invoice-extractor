@@ -1,0 +1,630 @@
+{
+  "invoice_01.pdf": {
+    "invoice_number": "INV-2025-4553",
+    "invoice_date": "2025-06-13",
+    "due_date": "2025-07-13",
+    "currency": "INR",
+    "vendor": {
+      "name": "Sharma Office Supplies",
+      "gstin": "07HEXDV8196B2Z5",
+      "address": "190, Station Road, Delhi - 356787"
+    },
+    "buyer": {
+      "name": "Urban Nest Interiors",
+      "gstin": "07ARGWU8637SIZ0",
+      "address": "60, Park Avenue, Delhi - 731262"
+    },
+    "line_items": [
+      {
+        "description": "USB-C cable 1m",
+        "hsn_sac": "8544",
+        "quantity": 7.0,
+        "unit_price": 198.0,
+        "tax_rate": 18.0,
+        "amount": 1386.0
+      },
+      {
+        "description": "Steel office chair",
+        "hsn_sac": "9401",
+        "quantity": 25.0,
+        "unit_price": 3510.0,
+        "tax_rate": 18.0,
+        "amount": 87750.0
+      },
+      {
+        "description": "Website maintenance (monthly)",
+        "hsn_sac": "998314",
+        "quantity": 6.0,
+        "unit_price": 9350.0,
+        "tax_rate": 18.0,
+        "amount": 56100.0
+      }
+    ],
+    "subtotal": 145236.0,
+    "cgst": 13071.24,
+    "sgst": 13071.24,
+    "igst": 0.0,
+    "grand_total": 171378.48
+  },
+  "invoice_02.pdf": {
+    "invoice_number": "SI/24-25/2678",
+    "invoice_date": "2025-06-25",
+    "due_date": "2025-07-10",
+    "currency": "INR",
+    "vendor": {
+      "name": "Zenith Catering",
+      "gstin": "27MCRJU9593W5Z2",
+      "address": "118, Park Avenue, Maharashtra - 230889"
+    },
+    "buyer": {
+      "name": "Northwind Traders",
+      "gstin": "27HDMIO5255GIZ4",
+      "address": "59, Station Road, Maharashtra - 183667"
+    },
+    "line_items": [
+      {
+        "description": "Cloud hosting, 1 year",
+        "hsn_sac": "998315",
+        "quantity": 1.0,
+        "unit_price": 15840.0,
+        "tax_rate": 18.0,
+        "amount": 15840.0
+      },
+      {
+        "description": "Laptop stand, aluminium",
+        "hsn_sac": "8473",
+        "quantity": 26.0,
+        "unit_price": 1595.0,
+        "tax_rate": 18.0,
+        "amount": 41470.0
+      },
+      {
+        "description": "Courier and freight charges",
+        "hsn_sac": "996812",
+        "quantity": 2.0,
+        "unit_price": 1200.0,
+        "tax_rate": 18.0,
+        "amount": 2400.0
+      },
+      {
+        "description": "Cotton uniform shirt",
+        "hsn_sac": "6205",
+        "quantity": 37.0,
+        "unit_price": 594.0,
+        "tax_rate": 5.0,
+        "amount": 21978.0
+      },
+      {
+        "description": "USB-C cable 1m",
+        "hsn_sac": "8544",
+        "quantity": 14.0,
+        "unit_price": 275.0,
+        "tax_rate": 18.0,
+        "amount": 3850.0
+      },
+      {
+        "description": "Website maintenance (monthly)",
+        "hsn_sac": "998314",
+        "quantity": 7.0,
+        "unit_price": 10625.0,
+        "tax_rate": 18.0,
+        "amount": 74375.0
+      },
+      {
+        "description": "A4 copier paper, 500 sheets",
+        "hsn_sac": "4802",
+        "quantity": 10.0,
+        "unit_price": 308.0,
+        "tax_rate": 12.0,
+        "amount": 3080.0
+      },
+      {
+        "description": "Ball pen box (50 pcs)",
+        "hsn_sac": "9608",
+        "quantity": 9.0,
+        "unit_price": 320.0,
+        "tax_rate": 12.0,
+        "amount": 2880.0
+      }
+    ],
+    "subtotal": 165873.0,
+    "cgst": 13321.2,
+    "sgst": 13321.2,
+    "igst": 0.0,
+    "grand_total": 192515.4
+  },
+  "invoice_03.pdf": {
+    "invoice_number": "GST/4316",
+    "invoice_date": "2025-06-11",
+    "due_date": "2025-07-26",
+    "currency": "INR",
+    "vendor": {
+      "name": "Lotus Print House",
+      "gstin": "36QPCYB1226T5ZO",
+      "address": "93, Industrial Area Phase 2, Telangana - 245051"
+    },
+    "buyer": {
+      "name": "Maple Leaf Hotels",
+      "gstin": "09IRAVX1845DJZR",
+      "address": "153, Market Street, Uttar Pradesh - 654816"
+    },
+    "line_items": [
+      {
+        "description": "Cotton uniform shirt",
+        "hsn_sac": "6205",
+        "quantity": 20.0,
+        "unit_price": 540.0,
+        "tax_rate": 5.0,
+        "amount": 10800.0
+      },
+      {
+        "description": "Ball pen box (50 pcs)",
+        "hsn_sac": "9608",
+        "quantity": 10.0,
+        "unit_price": 352.0,
+        "tax_rate": 12.0,
+        "amount": 3520.0
+      },
+      {
+        "description": "Courier and freight charges",
+        "hsn_sac": "996812",
+        "quantity": 3.0,
+        "unit_price": 1080.0,
+        "tax_rate": 18.0,
+        "amount": 3240.0
+      }
+    ],
+    "subtotal": 17560.0,
+    "cgst": 0.0,
+    "sgst": 0.0,
+    "igst": 1545.6,
+    "grand_total": 19105.6
+  },
+  "invoice_04.pdf": {
+    "invoice_number": "A-03682",
+    "invoice_date": "2026-06-14",
+    "due_date": "2026-06-29",
+    "currency": "INR",
+    "vendor": {
+      "name": "Sharma Office Supplies",
+      "gstin": "19ZJHBH9117CZZ8",
+      "address": "29, Station Road, West Bengal - 972064"
+    },
+    "buyer": {
+      "name": "Bright Minds Academy",
+      "gstin": "19FIQTN3834MOZS",
+      "address": "169, Market Street, West Bengal - 676510"
+    },
+    "line_items": [
+      {
+        "description": "Website maintenance (monthly)",
+        "hsn_sac": "998314",
+        "quantity": 10.0,
+        "unit_price": 8500.0,
+        "tax_rate": 18.0,
+        "amount": 85000.0
+      },
+      {
+        "description": "A4 copier paper, 500 sheets",
+        "hsn_sac": "4802",
+        "quantity": 38.0,
+        "unit_price": 280.0,
+        "tax_rate": 12.0,
+        "amount": 10640.0
+      }
+    ],
+    "subtotal": 95640.0,
+    "cgst": 8288.4,
+    "sgst": 8288.4,
+    "igst": 0.0,
+    "grand_total": 112216.8
+  },
+  "invoice_05.pdf": {
+    "invoice_number": "INV-2025-1791",
+    "invoice_date": "2025-03-04",
+    "due_date": "2025-04-03",
+    "currency": "INR",
+    "vendor": {
+      "name": "Zenith Catering",
+      "gstin": "07CBKCQ3473R9ZU",
+      "address": "162, MG Road, Delhi - 340062"
+    },
+    "buyer": {
+      "name": "Urban Nest Interiors",
+      "gstin": "07NGDDV6566O4Z6",
+      "address": "201, Market Street, Delhi - 946721"
+    },
+    "line_items": [
+      {
+        "description": "USB-C cable 1m",
+        "hsn_sac": "8544",
+        "quantity": 9.0,
+        "unit_price": 275.0,
+        "tax_rate": 18.0,
+        "amount": 2475.0
+      },
+      {
+        "description": "Soft drink crate",
+        "hsn_sac": "2202",
+        "quantity": 12.0,
+        "unit_price": 528.0,
+        "tax_rate": 28.0,
+        "amount": 6336.0
+      },
+      {
+        "description": "Cotton uniform shirt",
+        "hsn_sac": "6205",
+        "quantity": 30.0,
+        "unit_price": 540.0,
+        "tax_rate": 5.0,
+        "amount": 16200.0
+      },
+      {
+        "description": "Packaged drinking water, 20L",
+        "hsn_sac": "2201",
+        "quantity": 5.0,
+        "unit_price": 75.0,
+        "tax_rate": 5.0,
+        "amount": 375.0
+      }
+    ],
+    "subtotal": 25386.0,
+    "cgst": 1524.17,
+    "sgst": 1524.17,
+    "igst": 0.0,
+    "grand_total": 28434.34
+  },
+  "invoice_06.pdf": {
+    "invoice_number": "SI/24-25/0937",
+    "invoice_date": "2025-03-04",
+    "due_date": null,
+    "currency": "INR",
+    "vendor": {
+      "name": "Sunrise Packaging Co",
+      "gstin": "27YHFNP7360FPZ0",
+      "address": "215, MG Road, Maharashtra - 197793"
+    },
+    "buyer": {
+      "name": "Maple Leaf Hotels",
+      "gstin": "36NWXZR7234G4ZY",
+      "address": "68, Market Street, Telangana - 399105"
+    },
+    "line_items": [
+      {
+        "description": "LED panel light 18W",
+        "hsn_sac": "9405",
+        "quantity": 31.0,
+        "unit_price": 380.0,
+        "tax_rate": 12.0,
+        "amount": 11780.0
+      }
+    ],
+    "subtotal": 11780.0,
+    "cgst": 0.0,
+    "sgst": 0.0,
+    "igst": 1413.6,
+    "grand_total": 13193.6
+  },
+  "invoice_07.pdf": {
+    "invoice_number": "GST/1189",
+    "invoice_date": "2025-11-20",
+    "due_date": null,
+    "currency": "INR",
+    "vendor": {
+      "name": "Nimbus Tech Solutions",
+      "gstin": "07VHMDS3990T6ZQ",
+      "address": "18, Park Avenue, Delhi - 171262"
+    },
+    "buyer": {
+      "name": "Northwind Traders",
+      "gstin": "07KIGVW5346EKZT",
+      "address": "150, Park Avenue, Delhi - 648177"
+    },
+    "line_items": [
+      {
+        "description": "Packaged drinking water, 20L",
+        "hsn_sac": "2201",
+        "quantity": 40.0,
+        "unit_price": 54.0,
+        "tax_rate": 5.0,
+        "amount": 2160.0
+      }
+    ],
+    "subtotal": 2160.0,
+    "cgst": 54.0,
+    "sgst": 54.0,
+    "igst": 0.0,
+    "grand_total": 2268.0
+  },
+  "invoice_08.pdf": {
+    "invoice_number": "A-08281",
+    "invoice_date": "2025-07-28",
+    "due_date": "2025-08-27",
+    "currency": "INR",
+    "vendor": {
+      "name": "Sunrise Packaging Co",
+      "gstin": "33CHLJF7849ZYZ0",
+      "address": "68, Industrial Area Phase 2, Tamil Nadu - 465962"
+    },
+    "buyer": {
+      "name": "Northwind Traders",
+      "gstin": "33VDEID1824JEZL",
+      "address": "210, Park Avenue, Tamil Nadu - 413921"
+    },
+    "line_items": [
+      {
+        "description": "Laptop stand, aluminium",
+        "hsn_sac": "8473",
+        "quantity": 22.0,
+        "unit_price": 1450.0,
+        "tax_rate": 18.0,
+        "amount": 31900.0
+      },
+      {
+        "description": "A4 copier paper, 500 sheets",
+        "hsn_sac": "4802",
+        "quantity": 17.0,
+        "unit_price": 280.0,
+        "tax_rate": 12.0,
+        "amount": 4760.0
+      },
+      {
+        "description": "Ball pen box (50 pcs)",
+        "hsn_sac": "9608",
+        "quantity": 29.0,
+        "unit_price": 400.0,
+        "tax_rate": 12.0,
+        "amount": 11600.0
+      },
+      {
+        "description": "Courier and freight charges",
+        "hsn_sac": "996812",
+        "quantity": 9.0,
+        "unit_price": 1080.0,
+        "tax_rate": 18.0,
+        "amount": 9720.0
+      },
+      {
+        "description": "Cloud hosting, 1 year",
+        "hsn_sac": "998315",
+        "quantity": 2.0,
+        "unit_price": 12960.0,
+        "tax_rate": 18.0,
+        "amount": 25920.0
+      },
+      {
+        "description": "Soft drink crate",
+        "hsn_sac": "2202",
+        "quantity": 10.0,
+        "unit_price": 432.0,
+        "tax_rate": 28.0,
+        "amount": 4320.0
+      },
+      {
+        "description": "Steel office chair",
+        "hsn_sac": "9401",
+        "quantity": 24.0,
+        "unit_price": 3900.0,
+        "tax_rate": 18.0,
+        "amount": 93600.0
+      },
+      {
+        "description": "Packaged drinking water, 20L",
+        "hsn_sac": "2201",
+        "quantity": 28.0,
+        "unit_price": 60.0,
+        "tax_rate": 5.0,
+        "amount": 1680.0
+      }
+    ],
+    "subtotal": 183500.0,
+    "cgst": 16131.0,
+    "sgst": 16131.0,
+    "igst": 0.0,
+    "grand_total": 215762.0
+  },
+  "invoice_09.jpg": {
+    "invoice_number": "INV-2025-5729",
+    "invoice_date": "2025-08-16",
+    "due_date": "2025-09-15",
+    "currency": "INR",
+    "vendor": {
+      "name": "Sharma Office Supplies",
+      "gstin": "09VHVDL8692HBZB",
+      "address": "231, Station Road, Uttar Pradesh - 320281"
+    },
+    "buyer": {
+      "name": "Maple Leaf Hotels",
+      "gstin": "29KZNZV3421M3ZU",
+      "address": "7, Industrial Area Phase 2, Karnataka - 872343"
+    },
+    "line_items": [
+      {
+        "description": "Soft drink crate",
+        "hsn_sac": "2202",
+        "quantity": 13.0,
+        "unit_price": 600.0,
+        "tax_rate": 28.0,
+        "amount": 7800.0
+      },
+      {
+        "description": "Steel office chair",
+        "hsn_sac": "9401",
+        "quantity": 22.0,
+        "unit_price": 4290.0,
+        "tax_rate": 18.0,
+        "amount": 94380.0
+      },
+      {
+        "description": "USB-C cable 1m",
+        "hsn_sac": "8544",
+        "quantity": 5.0,
+        "unit_price": 242.0,
+        "tax_rate": 18.0,
+        "amount": 1210.0
+      },
+      {
+        "description": "Printer toner cartridge",
+        "hsn_sac": "8443",
+        "quantity": 23.0,
+        "unit_price": 3562.5,
+        "tax_rate": 18.0,
+        "amount": 81937.5
+      },
+      {
+        "description": "A4 copier paper, 500 sheets",
+        "hsn_sac": "4802",
+        "quantity": 35.0,
+        "unit_price": 308.0,
+        "tax_rate": 12.0,
+        "amount": 10780.0
+      }
+    ],
+    "subtotal": 196107.5,
+    "cgst": 0.0,
+    "sgst": 0.0,
+    "igst": 35432.55,
+    "grand_total": 231540.05
+  },
+  "invoice_10.jpg": {
+    "invoice_number": "SI/24-25/4921",
+    "invoice_date": "2025-05-08",
+    "due_date": null,
+    "currency": "INR",
+    "vendor": {
+      "name": "Greenleaf Traders",
+      "gstin": "27XZKNT8169GHZ2",
+      "address": "153, Market Street, Maharashtra - 462479"
+    },
+    "buyer": {
+      "name": "Evergreen Pharma",
+      "gstin": "27ZRVXX3561VMZK",
+      "address": "112, MG Road, Maharashtra - 645175"
+    },
+    "line_items": [
+      {
+        "description": "Courier and freight charges",
+        "hsn_sac": "996812",
+        "quantity": 9.0,
+        "unit_price": 1200.0,
+        "tax_rate": 18.0,
+        "amount": 10800.0
+      },
+      {
+        "description": "Cloud hosting, 1 year",
+        "hsn_sac": "998315",
+        "quantity": 4.0,
+        "unit_price": 18000.0,
+        "tax_rate": 18.0,
+        "amount": 72000.0
+      },
+      {
+        "description": "Website maintenance (monthly)",
+        "hsn_sac": "998314",
+        "quantity": 11.0,
+        "unit_price": 10625.0,
+        "tax_rate": 18.0,
+        "amount": 116875.0
+      },
+      {
+        "description": "Steel office chair",
+        "hsn_sac": "9401",
+        "quantity": 12.0,
+        "unit_price": 4290.0,
+        "tax_rate": 18.0,
+        "amount": 51480.0
+      },
+      {
+        "description": "Laptop stand, aluminium",
+        "hsn_sac": "8473",
+        "quantity": 26.0,
+        "unit_price": 1305.0,
+        "tax_rate": 18.0,
+        "amount": 33930.0
+      }
+    ],
+    "subtotal": 285085.0,
+    "cgst": 25657.65,
+    "sgst": 25657.65,
+    "igst": 0.0,
+    "grand_total": 336400.3
+  },
+  "invoice_11.jpg": {
+    "invoice_number": "GST/0091",
+    "invoice_date": "2026-05-22",
+    "due_date": "2026-06-06",
+    "currency": "INR",
+    "vendor": {
+      "name": "Orbit IT Services",
+      "gstin": "19PZZXF1489K6ZF",
+      "address": "173, Industrial Area Phase 2, West Bengal - 636004"
+    },
+    "buyer": {
+      "name": "Northwind Traders",
+      "gstin": "19GEABH7917NDZO",
+      "address": "80, Industrial Area Phase 2, West Bengal - 945742"
+    },
+    "line_items": [
+      {
+        "description": "Steel office chair",
+        "hsn_sac": "9401",
+        "quantity": 15.0,
+        "unit_price": 3900.0,
+        "tax_rate": 18.0,
+        "amount": 58500.0
+      },
+      {
+        "description": "Cloud hosting, 1 year",
+        "hsn_sac": "998315",
+        "quantity": 12.0,
+        "unit_price": 18000.0,
+        "tax_rate": 18.0,
+        "amount": 216000.0
+      }
+    ],
+    "subtotal": 274500.0,
+    "cgst": 24705.0,
+    "sgst": 24705.0,
+    "igst": 0.0,
+    "grand_total": 323910.0
+  },
+  "invoice_12.jpg": {
+    "invoice_number": "A-03506",
+    "invoice_date": "2025-08-25",
+    "due_date": "2025-09-09",
+    "currency": "INR",
+    "vendor": {
+      "name": "Orbit IT Services",
+      "gstin": "24NROFX7743UIZX",
+      "address": "157, Civil Lines, Gujarat - 629298"
+    },
+    "buyer": {
+      "name": "Vertex Auto Parts",
+      "gstin": "19OCWJH4558C9Z9",
+      "address": "161, Industrial Area Phase 2, West Bengal - 387936"
+    },
+    "line_items": [
+      {
+        "description": "Cloud hosting, 1 year",
+        "hsn_sac": "998315",
+        "quantity": 6.0,
+        "unit_price": 18000.0,
+        "tax_rate": 18.0,
+        "amount": 108000.0
+      },
+      {
+        "description": "Soft drink crate",
+        "hsn_sac": "2202",
+        "quantity": 27.0,
+        "unit_price": 432.0,
+        "tax_rate": 28.0,
+        "amount": 11664.0
+      }
+    ],
+    "subtotal": 119664.0,
+    "cgst": 0.0,
+    "sgst": 0.0,
+    "igst": 22705.92,
+    "grand_total": 142369.92
+  }
+}

@@ -1,0 +1,270 @@
+{
+  "model": "gemini-3.8-flash",
+  "files": {
+    "invoice_01.pdf": {
+      "scores": {
+        "invoice_number": true,
+        "invoice_date": true,
+        "due_date": true,
+        "vendor_name": true,
+        "vendor_gstin": true,
+        "buyer_name": true,
+        "buyer_gstin": true,
+        "subtotal": true,
+        "cgst": true,
+        "sgst": true,
+        "igst": true,
+        "grand_total": true,
+        "line_item_count": true,
+        "line_item_amounts": true,
+        "line_item_hsn_codes": true
+      },
+      "flags": [],
+      "seconds": 0.0,
+      "from_cache": true
+    },
+    "invoice_02.pdf": {
+      "scores": {
+        "invoice_number": true,
+        "invoice_date": true,
+        "due_date": true,
+        "vendor_name": true,
+        "vendor_gstin": true,
+        "buyer_name": true,
+        "buyer_gstin": true,
+        "subtotal": true,
+        "cgst": true,
+        "sgst": true,
+        "igst": true,
+        "grand_total": true,
+        "line_item_count": true,
+        "line_item_amounts": true,
+        "line_item_hsn_codes": true
+      },
+      "flags": [],
+      "seconds": 0.0,
+      "from_cache": true
+    },
+    "invoice_03.pdf": {
+      "scores": {
+        "invoice_number": true,
+        "invoice_date": true,
+        "due_date": true,
+        "vendor_name": true,
+        "vendor_gstin": true,
+        "buyer_name": true,
+        "buyer_gstin": true,
+        "subtotal": true,
+        "cgst": true,
+        "sgst": true,
+        "igst": true,
+        "grand_total": true,
+        "line_item_count": true,
+        "line_item_amounts": true,
+        "line_item_hsn_codes": true
+      },
+      "flags": [],
+      "seconds": 0.0,
+      "from_cache": true
+    },
+    "invoice_04.pdf": {
+      "scores": {
+        "invoice_number": true,
+        "invoice_date": true,
+        "due_date": true,
+        "vendor_name": true,
+        "vendor_gstin": true,
+        "buyer_name": true,
+        "buyer_gstin": true,
+        "subtotal": true,
+        "cgst": true,
+        "sgst": true,
+        "igst": true,
+        "grand_total": true,
+        "line_item_count": true,
+        "line_item_amounts": true,
+        "line_item_hsn_codes": true
+      },
+      "flags": [],
+      "seconds": 0.0,
+      "from_cache": true
+    },
+    "invoice_05.pdf": {
+      "scores": {
+        "invoice_number": true,
+        "invoice_date": true,
+        "due_date": true,
+        "vendor_name": true,
+        "vendor_gstin": true,
+        "buyer_name": true,
+        "buyer_gstin": true,
+        "subtotal": true,
+        "cgst": true,
+        "sgst": true,
+        "igst": true,
+        "grand_total": true,
+        "line_item_count": true,
+        "line_item_amounts": true,
+        "line_item_hsn_codes": true
+      },
+      "flags": [],
+      "seconds": 0.0,
+      "from_cache": true
+    },
+    "invoice_06.pdf": {
+      "scores": {
+        "invoice_number": true,
+        "invoice_date": true,
+        "due_date": true,
+        "vendor_name": true,
+        "vendor_gstin": true,
+        "buyer_name": true,
+        "buyer_gstin": true,
+        "subtotal": true,
+        "cgst": true,
+        "sgst": true,
+        "igst": true,
+        "grand_total": true,
+        "line_item_count": true,
+        "line_item_amounts": true,
+        "line_item_hsn_codes": true
+      },
+      "flags": [],
+      "seconds": 0.0,
+      "from_cache": true
+    },
+    "invoice_07.pdf": {
+      "scores": {
+        "invoice_number": true,
+        "invoice_date": true,
+        "due_date": true,
+        "vendor_name": true,
+        "vendor_gstin": true,
+        "buyer_name": true,
+        "buyer_gstin": true,
+        "subtotal": true,
+        "cgst": true,
+        "sgst": true,
+        "igst": true,
+        "grand_total": true,
+        "line_item_count": true,
+        "line_item_amounts": true,
+        "line_item_hsn_codes": true
+      },
+      "flags": [],
+      "seconds": 0.0,
+      "from_cache": true
+    },
+    "invoice_08.pdf": {
+      "scores": {
+        "invoice_number": true,
+        "invoice_date": true,
+        "due_date": true,
+        "vendor_name": true,
+        "vendor_gstin": true,
+        "buyer_name": true,
+        "buyer_gstin": true,
+        "subtotal": true,
+        "cgst": true,
+        "sgst": true,
+        "igst": true,
+        "grand_total": true,
+        "line_item_count": true,
+        "line_item_amounts": true,
+        "line_item_hsn_codes": true
+      },
+      "flags": [],
+      "seconds": 0.0,
+      "from_cache": true
+    },
+    "invoice_09.jpg": {
+      "scores": {
+        "invoice_number": true,
+        "invoice_date": true,
+        "due_date": true,
+        "vendor_name": true,
+        "vendor_gstin": true,
+        "buyer_name": true,
+        "buyer_gstin": true,
+        "subtotal": true,
+        "cgst": true,
+        "sgst": true,
+        "igst": true,
+        "grand_total": true,
+        "line_item_count": true,
+        "line_item_amounts": true,
+        "line_item_hsn_codes": true
+      },
+      "flags": [],
+      "seconds": 0.0,
+      "from_cache": true
+    },
+    "invoice_10.jpg": {
+      "scores": {
+        "invoice_number": true,
+        "invoice_date": true,
+        "due_date": true,
+        "vendor_name": true,
+        "vendor_gstin": true,
+        "buyer_name": true,
+        "buyer_gstin": true,
+        "subtotal": true,
+        "cgst": true,
+        "sgst": true,
+        "igst": true,
+        "grand_total": true,
+        "line_item_count": true,
+        "line_item_amounts": true,
+        "line_item_hsn_codes": true
+      },
+      "flags": [],
+      "seconds": 0.0,
+      "from_cache": true
+    },
+    "invoice_11.jpg": {
+      "scores": {
+        "invoice_number": true,
+        "invoice_date": true,
+        "due_date": true,
+        "vendor_name": true,
+        "vendor_gstin": true,
+        "buyer_name": true,
+        "buyer_gstin": true,
+        "subtotal": true,
+        "cgst": true,
+        "sgst": true,
+        "igst": true,
+        "grand_total": true,
+        "line_item_count": true,
+        "line_item_amounts": true,
+        "line_item_hsn_codes": true
+      },
+      "flags": [],
+      "seconds": 0.0,
+      "from_cache": true
+    },
+    "invoice_12.jpg": {
+      "scores": {
+        "invoice_number": true,
+        "invoice_date": true,
+        "due_date": true,
+        "vendor_name": true,
+        "vendor_gstin": true,
+        "buyer_name": true,
+        "buyer_gstin": true,
+        "subtotal": true,
+        "cgst": true,
+        "sgst": true,
+        "igst": true,
+        "grand_total": true,
+        "line_item_count": true,
+        "line_item_amounts": true,
+        "line_item_hsn_codes": true
+      },
+      "flags": [],
+      "seconds": 0.0,
+      "from_cache": true
+    }
+  },
+  "overall": "100.0%"
+}
