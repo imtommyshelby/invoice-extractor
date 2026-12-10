@@ -3,7 +3,8 @@
 Upload an Indian GST invoice (PDF or phone photo) and get clean, structured data back, with automatic
 checks that flag anything that does not add up.
 
-![Invoice Extractor web UI showing extracted line items and the validation result](docs/demo.png)
+<img width="2552" height="1347" alt="Screenshot 2026-12-10 at 16 11 02" src="https://github.com/user-attachments/assets/17b5040c-87af-4790-b4c4-9914f11118e3" />
+
 
 *The web UI: pick a sample or upload an invoice, and get structured data plus validation warnings.*
 
